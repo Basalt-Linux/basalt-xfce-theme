@@ -1,0 +1,13 @@
+Source: basalt-xfce-theme
+Section: xfce
+Priority: optional
+Maintainer: Basalt Linux
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+
+Package: basalt-xfce-theme
+Architecture: all
+Depends: ${misc:Depends}
+Description: Basalt Xfce theme
+ The Basalt Linux Xfce theme, light and dark. Based on the
+ Matcha theme by vinceliuice (GPL-3.0).

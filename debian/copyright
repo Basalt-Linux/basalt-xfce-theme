@@ -1,0 +1,10 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Matcha-gtk-theme
+Source: https://github.com/vinceliuice/Matcha-gtk-theme
+
+Files: *
+Copyright: vinceliuice
+License: GPL-3.0-or-later
+Comment:
+ Basalt Linux packaging: renamed to Basalt, accent colour
+ changed to Basalt orange.
