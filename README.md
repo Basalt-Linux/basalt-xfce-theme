@@ -6,9 +6,12 @@ Light and dark theme for Basalt Linux Xfce edition.
 
 ```bash
 cd /tmp
-for r in basalt-artwork basalt-grub-theme basalt-plymouth-theme basalt-branding basalt-icon-theme basalt-xfce-theme basalt-cursor-theme; do git clone https://github.com/Basalt-Linux/$r; done
-sudo cp -a basalt-xfce-theme/usr/share/themes/* /usr/share/themes/
-sudo cp -a basalt-icon-theme/usr/share/icons/* /usr/share/icons/
-sudo cp -a basalt-cursor-theme/usr/share/icons/* /usr/share/icons/
-sudo cp basalt-artwork/backgrounds/*.jpg /usr/share/backgrounds/
+wget https://github.com/Basalt-Linux/basalt-artwork/releases/download/package-20261229130257/basalt-artwork_2.1_all.deb
+wget https://github.com/Basalt-Linux/basalt-grub-theme/releases/download/package-20261229130611/basalt-grub-theme_3.0_all.deb
+wget https://github.com/Basalt-Linux/basalt-plymouth-theme/releases/download/package-20261229130259/basalt-plymouth-theme_2.0_all.deb
+wget https://github.com/Basalt-Linux/basalt-branding/releases/download/package-20261229130259/basalt-branding_2.0_all.deb
+wget https://github.com/Basalt-Linux/basalt-icon-theme/releases/download/package-20261229130400/basalt-icon-theme_2.3_all.deb
+wget https://github.com/Basalt-Linux/basalt-xfce-theme/releases/download/package-20261229130311/basalt-xfce-theme_1.0-1_all.deb
+wget https://github.com/Basalt-Linux/basalt-cursor-theme/releases/download/package-20261229130322/basalt-cursor-theme_1.0-1_all.deb
+sudo apt install -y ./*.deb
 ```
