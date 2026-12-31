@@ -1,12 +1,12 @@
 [Desktop Entry]
 Type=X-GNOME-Metatheme
 Name=Basalt
-Comment=A dark modern design theme
+Comment=Basalt Linux theme
 Encoding=UTF-8
 
 [X-GNOME-Metatheme]
 GtkTheme=Basalt
 MetacityTheme=Basalt
-IconTheme=Qogir-manjaro
-CursorTheme=Qogir-manjaro
-ButtonLayout=menu:minimize,maximize,close
+IconTheme=Basalt
+CursorTheme=Basalt-Cursor
+ButtonLayout=:minimize,maximize,close

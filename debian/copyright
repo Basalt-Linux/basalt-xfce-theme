@@ -1,10 +1,11 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: Matcha-gtk-theme
-Source: https://github.com/vinceliuice/Matcha-gtk-theme
+Upstream-Name: mint-themes
+Source: https://github.com/linuxmint/mint-themes
 
 Files: *
-Copyright: vinceliuice
+Copyright: Linux Mint team and contributors
 License: GPL-3.0-or-later
 Comment:
- Basalt Linux packaging: renamed to Basalt, accent colour
- changed to Basalt orange.
+ Based on the Mint-Y theme by the Linux Mint team, which is
+ based on the Arc theme by horst3180. Renamed to Basalt and
+ Basalt-Dark, accent colour changed to Basalt orange.
