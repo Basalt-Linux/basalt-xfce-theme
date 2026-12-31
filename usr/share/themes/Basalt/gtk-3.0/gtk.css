@@ -34,7 +34,7 @@
     background-color: #fcfcfd;
     color: rgba(0, 0, 0, 0.42); }
   .gtkstyle-fallback:selected {
-    background-color: #35A854;
+    background-color: #FF5A00;
     color: #FFFFFF; }
 
 .view, iconview,
@@ -71,7 +71,7 @@ label.separator {
 
 label selection {
   color: #FFFFFF;
-  background-color: #35A854; }
+  background-color: #FF5A00; }
 
 label:disabled {
   color: rgba(0, 0, 0, 0.42); }
@@ -95,7 +95,7 @@ assistant .sidebar label {
   padding: 6px 12px; }
 
 assistant .sidebar label.highlight {
-  background-color: #35A854;
+  background-color: #FF5A00;
   color: #FFFFFF; }
 
 textview {
@@ -154,7 +154,7 @@ entry {
   entry:focus {
     background-clip: border-box;
     color: #303030;
-    border-color: #35A854;
+    border-color: #FF5A00;
     background-color: #FFFFFF; }
   entry:disabled {
     color: rgba(0, 0, 0, 0.42);
@@ -200,7 +200,7 @@ entry {
       background-color: WHITE;
       color: #FC4138; }
   entry:drop(active):focus, entry:drop(active) {
-    border-color: #35A854;
+    border-color: #FF5A00;
     box-shadow: none; }
   .osd entry {
     color: #DBDBDB;
@@ -211,18 +211,18 @@ entry {
     .osd entry:focus {
       color: #FFFFFF;
       border-color: rgba(33, 33, 33, 0.4);
-      background-color: #35A854; }
+      background-color: #FF5A00; }
     .osd entry:disabled {
       color: rgba(219, 219, 219, 0.55);
       background-color: rgba(120, 120, 120, 0.25); }
     .osd entry selection:focus, .osd entry selection {
-      color: #35A854;
+      color: #FF5A00;
       background-color: #FFFFFF; }
   entry progress {
     margin: 0 -6px;
     border-radius: 0;
     border-width: 0 0 2px;
-    border-color: #35A854;
+    border-color: #FF5A00;
     border-style: solid;
     background-image: none;
     background-color: transparent;
@@ -233,13 +233,13 @@ treeview entry.flat, treeview entry {
   background-image: none;
   background-color: #FFFFFF; }
   treeview entry.flat:focus, treeview entry:focus {
-    border-color: #35A854; }
+    border-color: #FF5A00; }
 
 @keyframes needs_attention {
   from {
-    background-image: -gtk-gradient(radial, center center, 0, center center, 0.01, to(#35A854), to(transparent)); }
+    background-image: -gtk-gradient(radial, center center, 0, center center, 0.01, to(#FF5A00), to(transparent)); }
   to {
-    background-image: -gtk-gradient(radial, center center, 0, center center, 0.5, to(#35A854), to(transparent)); } }
+    background-image: -gtk-gradient(radial, center center, 0, center center, 0.5, to(#FF5A00), to(transparent)); } }
 
 button {
   min-height: 22px;
@@ -326,8 +326,8 @@ button {
       padding-right: 8px;
       padding-left: 8px; }
   combobox:drop(active) button.combo, button:drop(active) {
-    color: #35A854;
-    border-color: #35A854;
+    color: #FF5A00;
+    border-color: #FF5A00;
     box-shadow: none; }
   button.osd {
     color: #DBDBDB;
@@ -340,7 +340,7 @@ button {
       min-height: 36px;
       min-width: 36px; }
     button.osd:hover {
-      color: #35A854; }
+      color: #FF5A00; }
     button.osd:active, button.osd:checked {
       color: #DBDBDB;
       outline-color: rgba(219, 219, 219, 0.3);
@@ -484,7 +484,7 @@ button {
       background-image: none; }
   .stack-switcher > button.needs-attention > label, .stack-switcher > button.needs-attention > image {
     animation: needs_attention 150ms ease-in;
-    background-image: -gtk-gradient(radial, center center, 0, center center, 0.5, to(#35A854), to(transparent));
+    background-image: -gtk-gradient(radial, center center, 0, center center, 0.5, to(#FF5A00), to(transparent));
     background-size: 6px 6px, 6px 6px;
     background-repeat: no-repeat;
     background-position: right 3px, right 4px; }
@@ -681,9 +681,9 @@ spinbutton {
   spinbutton:not(.vertical) > entry + button:not(:active):hover {
     box-shadow: none; }
   spinbutton:not(.vertical) > entry:focus + button {
-    border-left-color: #35A854; }
+    border-left-color: #FF5A00; }
   spinbutton:not(.vertical) > entry:drop(active) + button {
-    border-left-color: #35A854; }
+    border-left-color: #FF5A00; }
   .osd spinbutton:not(.vertical) > button:hover:not(:active),
   .osd spinbutton:not(.vertical) > button:hover + button {
     box-shadow: inset 1px 0 rgba(33, 33, 33, 0.4); }
@@ -700,9 +700,9 @@ spinbutton {
   spinbutton.vertical button.up {
     border-radius: 3px 3px 0 0; }
   spinbutton.vertical > entry:focus + button {
-    border-top-color: #35A854; }
+    border-top-color: #FF5A00; }
   spinbutton.vertical > entry:drop(active) + button {
-    border-top-color: #35A854; }
+    border-top-color: #FF5A00; }
 
 combobox button.combo {
   padding-top: 3px;
@@ -820,12 +820,12 @@ headerbar,
   headerbar.selection-mode,
   .selection-mode.titlebar:not(headerbar) {
     color: #FFFFFF;
-    background-color: #35A854;
+    background-color: #FF5A00;
     border-color: #30984c;
     box-shadow: none; }
     headerbar.selection-mode:backdrop,
     .selection-mode.titlebar:backdrop:not(headerbar) {
-      background-color: #35A854;
+      background-color: #FF5A00;
       color: rgba(255, 255, 255, 0.6); }
     headerbar.selection-mode button,
     .selection-mode.titlebar:not(headerbar) button {
@@ -849,8 +849,8 @@ headerbar,
       headerbar.selection-mode button:active, headerbar.selection-mode button:checked,
       .selection-mode.titlebar:not(headerbar) button:active,
       .selection-mode.titlebar:not(headerbar) button:checked {
-        color: #35A854;
-        outline-color: rgba(53, 168, 84, 0.3);
+        color: #FF5A00;
+        outline-color: rgba(255, 90, 0, 0.3);
         background-color: #FFFFFF;
         border-color: #FFFFFF; }
       headerbar.selection-mode button:disabled,
@@ -861,7 +861,7 @@ headerbar,
         headerbar.selection-mode button:disabled:active, headerbar.selection-mode button:disabled:checked,
         .selection-mode.titlebar:not(headerbar) button:disabled:active,
         .selection-mode.titlebar:not(headerbar) button:disabled:checked {
-          color: rgba(53, 168, 84, 0.4);
+          color: rgba(255, 90, 0, 0.4);
           background-color: rgba(255, 255, 255, 0.15);
           border-color: rgba(255, 255, 255, 0.15); }
     headerbar.selection-mode .selection-menu,
@@ -876,7 +876,7 @@ headerbar,
       .selection-mode.titlebar:not(headerbar) .selection-menu .arrow {
         -gtk-icon-source: -gtk-icontheme("pan-down-symbolic"); }
     .maximized headerbar.selection-mode, .maximized .selection-mode.titlebar:not(headerbar) {
-      background-color: #35a854; }
+      background-color: #FF5A00; }
   .tiled headerbar:backdrop, .tiled headerbar, .tiled-top headerbar:backdrop, .tiled-top headerbar, .tiled-right headerbar:backdrop, .tiled-right headerbar, .tiled-bottom headerbar:backdrop, .tiled-bottom headerbar, .tiled-left headerbar:backdrop, .tiled-left headerbar, .maximized headerbar:backdrop, .maximized headerbar, .fullscreen headerbar:backdrop, .fullscreen headerbar, .tiled .titlebar:not(headerbar), .tiled-top .titlebar:not(headerbar), .tiled-right .titlebar:not(headerbar), .tiled-bottom .titlebar:not(headerbar), .tiled-left .titlebar:not(headerbar), .maximized .titlebar:not(headerbar), .fullscreen .titlebar:not(headerbar) {
     border-radius: 0; }
   headerbar.default-decoration,
@@ -960,7 +960,7 @@ window > .titlebar:not(headerbar), window > .titlebar:not(headerbar):backdrop, w
   
   .primary-toolbar entry:focus, headerbar entry:focus {
     color: rgba(0, 0, 0, 0.87);
-    border-color: #35A854;
+    border-color: #FF5A00;
     background-color: rgba(255, 255, 255, 0.9);
     background-clip: border-box; }
     
@@ -972,11 +972,11 @@ window > .titlebar:not(headerbar), window > .titlebar:not(headerbar):backdrop, w
     background-color: rgba(255, 255, 255, 0.75); }
   
   .primary-toolbar entry selection:focus, headerbar entry selection:focus {
-    background-color: #35A854;
+    background-color: #FF5A00;
     color: #FFFFFF; }
   
   .primary-toolbar entry progress, headerbar entry progress {
-    border-color: #35A854;
+    border-color: #FF5A00;
     background-image: none;
     background-color: transparent; }
   
@@ -1149,7 +1149,7 @@ headerbar .linked:not(.vertical).path-bar > button {
       border-color: rgba(0, 0, 0, 0.17); }
       
       .primary-toolbar .linked:not(.vertical) entry + button:last-child:disabled:checked, headerbar .linked:not(.vertical) entry + button:last-child:disabled:checked {
-        background-color: rgba(53, 168, 84, 0.65);
+        background-color: rgba(255, 90, 0, 0.65);
         color: rgba(255, 255, 255, 0.75); }
 
 
@@ -1276,7 +1276,7 @@ headerbar .linked:not(.vertical).path-bar > button {
   
   .primary-toolbar combobox > .linked > button.combo:hover, headerbar combobox > .linked > button.combo:hover {
     color: rgba(0, 0, 0, 0.87);
-    border-color: #35A854;
+    border-color: #FF5A00;
     background-color: rgba(255, 255, 255, 0.9);
     box-shadow: none; }
   
@@ -1292,7 +1292,7 @@ headerbar .linked:not(.vertical).path-bar > button {
     box-shadow: none; }
   
   .primary-toolbar combobox > .linked > entry.combo:dir(ltr):focus, headerbar combobox > .linked > entry.combo:dir(ltr):focus {
-    box-shadow: 1px 0 #35A854; }
+    box-shadow: 1px 0 #FF5A00; }
 
 
 .primary-toolbar combobox > .linked > entry.combo:dir(rtl), headerbar combobox > .linked > entry.combo:dir(rtl) {
@@ -1302,7 +1302,7 @@ headerbar .linked:not(.vertical).path-bar > button {
     box-shadow: none; }
   
   .primary-toolbar combobox > .linked > entry.combo:dir(rtl):focus, headerbar combobox > .linked > entry.combo:dir(rtl):focus {
-    box-shadow: -1px 0 #35A854; }
+    box-shadow: -1px 0 #FF5A00; }
 
 
 .primary-toolbar combobox > .linked > button.combo:dir(ltr), headerbar combobox > .linked > button.combo:dir(ltr) {
@@ -1340,8 +1340,8 @@ headerbar .linked:not(.vertical).path-bar > button {
     border-color: rgba(0, 0, 0, 0.37); }
   
   .primary-toolbar scale slider:active, headerbar scale slider:active {
-    background-color: #35A854;
-    border-color: #35A854; }
+    background-color: #FF5A00;
+    border-color: #FF5A00; }
   
   .primary-toolbar scale slider:disabled, headerbar scale slider:disabled {
     background-color: #f8f8f9;
@@ -1391,7 +1391,7 @@ treeview.view {
     -GtkTreeView-tree-line-pattern: '';
     -GtkTreeView-expander-size: 16; }
   treeview.view acceleditor > label {
-    background-color: #35A854; }
+    background-color: #FF5A00; }
   treeview.view:selected, treeview.view:selected:focus {
     border-radius: 0;
     border-left-color: #9ad4aa;
@@ -1427,9 +1427,9 @@ treeview.view {
   treeview.view.progressbar, treeview.view.progressbar:focus {
     color: #FFFFFF;
     border-radius: 2px;
-    background-color: #35A854; }
+    background-color: #FF5A00; }
     treeview.view.progressbar:selected, treeview.view.progressbar:selected:focus, treeview.view.progressbar:focus:selected, treeview.view.progressbar:focus:selected:focus {
-      color: #35A854;
+      color: #FF5A00;
       box-shadow: none;
       background-color: #FFFFFF; }
   treeview.view.trough {
@@ -1466,8 +1466,8 @@ treeview.view {
   treeview.view header.button.dnd:hover,
   treeview.view header.button.dnd:active {
     transition: none;
-    color: #35A854;
-    box-shadow: inset 1px 1px 0 1px #35A854, inset -1px 0 0 1px #35A854, inset 1px 1px #FFFFFF, inset -1px 0 #FFFFFF; }
+    color: #FF5A00;
+    box-shadow: inset 1px 1px 0 1px #FF5A00, inset -1px 0 0 1px #FF5A00, inset 1px 1px #FFFFFF, inset -1px 0 #FFFFFF; }
 
 menubar,
 .menubar {
@@ -1783,7 +1783,7 @@ notebook {
         notebook > header > tabs > tab button.flat:hover {
           color: #ff4d4d; }
         notebook > header > tabs > tab button.flat:active, notebook > header > tabs > tab button.flat:active:hover {
-          color: #35A854; }
+          color: #FF5A00; }
     notebook > header button.flat {
       padding: 2px; }
 
@@ -1814,7 +1814,7 @@ scrollbar {
     scrollbar slider:hover {
       background-color: rgba(187, 187, 187, 0.961); }
     scrollbar slider:hover:active {
-      background-color: #35A854; }
+      background-color: #FF5A00; }
     scrollbar slider:disabled {
       background-color: transparent; }
   scrollbar.fine-tune slider {
@@ -2143,13 +2143,13 @@ scale {
       background-color: #fcfcfc;
       border-color: rgba(133, 133, 145, 0.3); }
     scale slider:active {
-      background-color: #35A854;
-      border-color: #35A854; }
+      background-color: #FF5A00;
+      border-color: #FF5A00; }
     .osd scale slider {
       background-color: #404040;
-      border-color: #35A854; }
+      border-color: #FF5A00; }
       .osd scale slider:hover {
-        background-color: #35A854; }
+        background-color: #FF5A00; }
       .osd scale slider:active {
         background-color: #298141;
         border-color: #298141; }
@@ -2176,7 +2176,7 @@ scale {
       background-color: #525252;
       outline-color: rgba(219, 219, 219, 0.2); }
       .osd scale trough highlight {
-        background-color: #35A854; }
+        background-color: #FF5A00; }
     menuitem:hover scale trough row:selected scale trough, infobar scale trough {
       background-color: rgba(0, 0, 0, 0.2); }
       menuitem:hover scale trough row:selected scale trough highlight, infobar scale trough highlight {
@@ -2187,12 +2187,12 @@ scale {
         background-color: rgba(0, 0, 0, 0.1); }
   scale highlight {
     border-radius: 2.5px;
-    background-color: #35A854; }
+    background-color: #FF5A00; }
     scale highlight:disabled {
-      background-color: rgba(53, 168, 84, 0.55); }
+      background-color: rgba(255, 90, 0, 0.55); }
   scale fill {
     border-radius: 2.5px;
-    background-color: rgba(53, 168, 84, 0.5); }
+    background-color: rgba(255, 90, 0, 0.5); }
     scale fill:disabled {
       background-color: transparent; }
   scale value {
@@ -2255,7 +2255,7 @@ progressbar {
       background-color: transparent;
       box-shadow: none; }
   progressbar progress {
-    background-color: #35A854;
+    background-color: #FF5A00;
     border-radius: 0px;
     box-shadow: none; }
     row:selected progressbar progress, infobar progressbar progress {
@@ -2268,7 +2268,7 @@ progressbar {
       background-color: rgba(0, 0, 0, 0.2); }
 
 .osd .progressbar {
-  background-color: #35A854; }
+  background-color: #FF5A00; }
 
 .osd .trough {
   background-color: white; }
@@ -2294,8 +2294,8 @@ levelbar.vertical.discrete block {
   margin: 1px 0; }
 
 levelbar block:not(.empty) {
-  border: 1px solid #35A854;
-  background-color: #35A854;
+  border: 1px solid #FF5A00;
+  background-color: #FF5A00;
   border-radius: 2px; }
 
 levelbar block.low {
@@ -2303,8 +2303,8 @@ levelbar block.low {
   background-color: #F27835; }
 
 levelbar block.high {
-  border-color: #35A854;
-  background-color: #35A854; }
+  border-color: #FF5A00;
+  background-color: #FF5A00; }
 
 levelbar block.full {
   border-color: #73D216;
@@ -2369,7 +2369,7 @@ scrolledwindow viewport.frame {
   border-style: none; }
 
 scrolledwindow overshoot.top {
-  background-image: -gtk-gradient(radial, center top, 0, center top, 0.6, from(rgba(53, 168, 84, 0.2)), to(rgba(53, 168, 84, 0)));
+  background-image: -gtk-gradient(radial, center top, 0, center top, 0.6, from(rgba(255, 90, 0, 0.2)), to(rgba(255, 90, 0, 0)));
   background-size: 100% 60%;
   background-repeat: no-repeat;
   background-position: center top;
@@ -2378,7 +2378,7 @@ scrolledwindow overshoot.top {
   box-shadow: none; }
 
 scrolledwindow overshoot.bottom {
-  background-image: -gtk-gradient(radial, center bottom, 0, center bottom, 0.6, from(rgba(53, 168, 84, 0.2)), to(rgba(53, 168, 84, 0)));
+  background-image: -gtk-gradient(radial, center bottom, 0, center bottom, 0.6, from(rgba(255, 90, 0, 0.2)), to(rgba(255, 90, 0, 0)));
   background-size: 100% 60%;
   background-repeat: no-repeat;
   background-position: center bottom;
@@ -2387,7 +2387,7 @@ scrolledwindow overshoot.bottom {
   box-shadow: none; }
 
 scrolledwindow overshoot.left {
-  background-image: -gtk-gradient(radial, left center, 0, left center, 0.6, from(rgba(53, 168, 84, 0.2)), to(rgba(53, 168, 84, 0)));
+  background-image: -gtk-gradient(radial, left center, 0, left center, 0.6, from(rgba(255, 90, 0, 0.2)), to(rgba(255, 90, 0, 0)));
   background-size: 60% 100%;
   background-repeat: no-repeat;
   background-position: left center;
@@ -2396,7 +2396,7 @@ scrolledwindow overshoot.left {
   box-shadow: none; }
 
 scrolledwindow overshoot.right {
-  background-image: -gtk-gradient(radial, right center, 0, right center, 0.6, from(rgba(53, 168, 84, 0.2)), to(rgba(53, 168, 84, 0)));
+  background-image: -gtk-gradient(radial, right center, 0, right center, 0.6, from(rgba(255, 90, 0, 0.2)), to(rgba(255, 90, 0, 0)));
   background-size: 60% 100%;
   background-repeat: no-repeat;
   background-position: right center;
@@ -2495,7 +2495,7 @@ row.activatable:selected.has-open-popup, row.activatable:selected:hover {
     border-color: rgba(33, 33, 33, 0.4);
     background-color: rgba(120, 120, 120, 0.4); }
     .app-notification button.flat {
-      border-color: rgba(53, 168, 84, 0); }
+      border-color: rgba(255, 90, 0, 0); }
     .app-notification button:hover {
       color: #DBDBDB;
       outline-color: rgba(219, 219, 219, 0.3);
@@ -2529,7 +2529,7 @@ calendar {
   border-radius: 3px;
   padding: 2px; }
   calendar:selected {
-    background-color: #35A854;
+    background-color: #FF5A00;
     color: #FFFFFF;
     border-radius: 1.5px; }
   calendar.header {
@@ -2658,16 +2658,16 @@ placessidebar row {
   placessidebar row.sidebar-placeholder-row {
     padding: 0 8px;
     min-height: 2px;
-    background-image: linear-gradient(to bottom, #35A854, #35A854);
+    background-image: linear-gradient(to bottom, #FF5A00, #FF5A00);
     background-clip: content-box; }
   placessidebar row.sidebar-new-bookmark-row {
-    color: #35A854; }
+    color: #FF5A00; }
   placessidebar row:drop(active):not(:disabled) {
-    box-shadow: inset 0 1px #35A854, inset 0 -1px #35A854; }
+    box-shadow: inset 0 1px #FF5A00, inset 0 -1px #FF5A00; }
     placessidebar row:drop(active):not(:disabled), placessidebar row:drop(active):not(:disabled) label, placessidebar row:drop(active):not(:disabled) image {
-      color: #35A854; }
+      color: #FF5A00; }
     placessidebar row:drop(active):not(:disabled):selected {
-      background-color: #35A854; }
+      background-color: #FF5A00; }
       placessidebar row:drop(active):not(:disabled):selected, placessidebar row:drop(active):not(:disabled):selected label, placessidebar row:drop(active):not(:disabled):selected image {
         color: #FFFFFF; }
 
@@ -2692,7 +2692,7 @@ paned > separator {
   background-image: linear-gradient(to bottom, #c8c8ce, #c8c8ce);
   background-size: 1px 1px; }
   paned > separator:selected {
-    background-image: linear-gradient(to bottom, #35A854, #35A854); }
+    background-image: linear-gradient(to bottom, #FF5A00, #FF5A00); }
   paned > separator.wide {
     min-width: 5px;
     min-height: 5px;
@@ -2727,11 +2727,11 @@ paned.vertical > separator {
 infobar {
   border-style: none; }
   infobar.info > revealer > box, infobar.question > revealer > box, infobar.warning > revealer > box, infobar.error > revealer > box {
-    background-color: #35A854;
+    background-color: #FF5A00;
     color: #FFFFFF;
     caret-color: currentColor; }
   infobar.info selection, infobar.question selection, infobar.warning selection, infobar.error selection {
-    color: #35A854;
+    color: #FF5A00;
     background-color: #FFFFFF; }
   infobar.info:disabled label, infobar.info:disabled image, infobar.question:disabled label, infobar.question:disabled image, infobar.warning:disabled label, infobar.warning:disabled image, infobar.error:disabled label, infobar.error:disabled image {
     color: rgba(255, 255, 255, 0.5); }
@@ -2767,7 +2767,7 @@ row:selected button:hover, infobar.info button:hover, infobar.question button:ho
 .primary-toolbar toolbar.selection-mode button:active,
 .selection-mode.primary-toolbar button:active, .primary-toolbar .selection-mode.inline-toolbar button:active, headerbar.selection-mode button:active, .primary-toolbar toolbar.selection-mode button:checked,
 .selection-mode.primary-toolbar button:checked, .primary-toolbar .selection-mode.inline-toolbar button:checked, headerbar.selection-mode button:checked, row:selected button:active, infobar.info button:active, infobar.question button:active, infobar.warning button:active, infobar.error button:active, row:selected button:checked, infobar.info button:checked, infobar.question button:checked, infobar.warning button:checked, infobar.error button:checked {
-  color: #35A854;
+  color: #FF5A00;
   background-color: #FFFFFF;
   border-color: #FFFFFF; }
 
@@ -2779,7 +2779,7 @@ row:selected button:disabled, infobar.info button:disabled, infobar.question but
   .primary-toolbar toolbar.selection-mode button:disabled:checked,
   .selection-mode.primary-toolbar button:disabled:checked, .primary-toolbar .selection-mode.inline-toolbar button:disabled:checked, headerbar.selection-mode button:disabled:checked, .primary-toolbar toolbar.selection-mode button:disabled:active,
   .selection-mode.primary-toolbar button:disabled:active, .primary-toolbar .selection-mode.inline-toolbar button:disabled:active, headerbar.selection-mode button:disabled:active, row:selected button:disabled:active, infobar.info button:disabled:active, infobar.question button:disabled:active, infobar.warning button:disabled:active, infobar.error button:disabled:active, row:selected button:disabled:checked, infobar.info button:disabled:checked, infobar.question button:disabled:checked, infobar.warning button:disabled:checked, infobar.error button:disabled:checked {
-    color: #35A854;
+    color: #FF5A00;
     background-color: rgba(255, 255, 255, 0.5);
     border-color: rgba(255, 255, 255, 0.4); }
 
@@ -2923,7 +2923,7 @@ button.circular-button,
 
 *:drop(active):focus,
 *:drop(active) {
-  box-shadow: inset 0 0 0 1px #35A854; }
+  box-shadow: inset 0 0 0 1px #FF5A00; }
 
 decoration {
   border-radius: 8px 8px 0 0;
@@ -3008,7 +3008,7 @@ headerbar button.titlebutton,
   headerbar button.titlebutton.close,
   .titlebar button.titlebutton.close {
     color: #FFFFFF;
-    background-image: -gtk-gradient(radial, center center, 0, center center, 0.5, to(#35A854), to(transparent)); }
+    background-image: -gtk-gradient(radial, center center, 0, center center, 0.5, to(#FF5A00), to(transparent)); }
     headerbar button.titlebutton.close:backdrop,
     .titlebar button.titlebutton.close:backdrop {
       background-image: -gtk-gradient(radial, center center, 0, center center, 0.5, to(#a9a9ab), to(transparent)); }
@@ -3047,7 +3047,7 @@ textview text:selected,
 textview text:selected:focus, .view text selection:focus, .view text selection,
 textview text selection:focus,
 textview text selection, iconview:selected, iconview:selected:focus, iconview text selection:focus, iconview text selection, flowbox flowboxchild:selected, entry selection:focus, entry selection, treeview.view:selected, treeview.view:selected:focus, row:selected {
-  background-color: #35A854; }
+  background-color: #FF5A00; }
   row:selected label, label:selected, .caja-navigation-window .view .cell:selected, .caja-navigation-window iconview .cell:selected, .caja-navigation-window .view .cell:selected:focus, .nemo-window .nemo-inactive-pane .view:selected:focus, .nemo-window .nemo-inactive-pane iconview:selected:focus, .nemo-window .nemo-inactive-pane .view:selected, .nemo-window .nemo-inactive-pane iconview:selected, .nemo-window .nemo-window-pane widget.entry:selected:focus, .nemo-window .nemo-window-pane widget.entry:selected, .nautilus-window placessidebar.sidebar list row.sidebar-row.has-open-popup:selected, .nautilus-window placessidebar.sidebar list row.sidebar-row:selected, .nautilus-window placessidebar.sidebar list row.sidebar-row:selected:hover, .nautilus-window placessidebar.sidebar list row.sidebar-row:active:hover,
   filechooser placessidebar.sidebar list row.sidebar-row.has-open-popup:selected,
   filechooser placessidebar.sidebar list row.sidebar-row:selected,
@@ -3120,7 +3120,7 @@ GtkHTML {
   color: #303030; }
   GtkHTML:active {
     color: #FFFFFF;
-    background-color: #35A854; }
+    background-color: #FF5A00; }
 
 SushiFontWidget {
   padding: 6px 12px; }
@@ -3158,7 +3158,7 @@ TerminalWindow .notebook .active-page .button:hover, TerminalWindow .notebook .p
   color: #ff4d4d; }
 
 TerminalWindow .notebook .active-page .button:active, TerminalWindow .notebook .prelight-page .button:active {
-  color: #35A854; }
+  color: #FF5A00; }
 
 vte-terminal {
   -TerminalScreen-background-darkness: 1.0;
@@ -3246,7 +3246,7 @@ filechooser placessidebar.sidebar list {
         opacity: 0.5; }
     .nautilus-window placessidebar.sidebar list row.sidebar-row.sidebar-new-bookmark-row,
     filechooser placessidebar.sidebar list row.sidebar-row.sidebar-new-bookmark-row {
-      color: #35A854; }
+      color: #FF5A00; }
       .nautilus-window placessidebar.sidebar list row.sidebar-row.sidebar-new-bookmark-row .sidebar-icon,
       filechooser placessidebar.sidebar list row.sidebar-row.sidebar-new-bookmark-row .sidebar-icon {
         color: inherit; }
@@ -3254,10 +3254,10 @@ filechooser placessidebar.sidebar list {
     filechooser placessidebar.sidebar list row.sidebar-row:drop(active):not(:disabled),
     filechooser placessidebar.sidebar list row.sidebar-row:drop(active):not(:disabled) label,
     filechooser placessidebar.sidebar list row.sidebar-row:drop(active):not(:disabled) .sidebar-icon {
-      color: #35A854; }
+      color: #FF5A00; }
     .nautilus-window placessidebar.sidebar list row.sidebar-row:drop(active):not(:disabled):selected,
     filechooser placessidebar.sidebar list row.sidebar-row:drop(active):not(:disabled):selected {
-      background-color: #35A854; }
+      background-color: #FF5A00; }
       .nautilus-window placessidebar.sidebar list row.sidebar-row:drop(active):not(:disabled):selected, .nautilus-window placessidebar.sidebar list row.sidebar-row:drop(active):not(:disabled):selected label, .nautilus-window placessidebar.sidebar list row.sidebar-row:drop(active):not(:disabled):selected .sidebar-icon,
       filechooser placessidebar.sidebar list row.sidebar-row:drop(active):not(:disabled):selected,
       filechooser placessidebar.sidebar list row.sidebar-row:drop(active):not(:disabled):selected label,
@@ -3293,7 +3293,7 @@ NautilusQueryEditor .search-bar.toolbar {
     background-color: rgba(0, 0, 0, 0.37);
     border-color: rgba(0, 0, 0, 0.37); }
   .disk-space-display.used {
-    background-color: rgba(53, 168, 84, 0.8);
+    background-color: rgba(255, 90, 0, 0.8);
     border-color: rgba(41, 129, 65, 0.8); }
   .disk-space-display.free {
     background-color: #f0f0f2;
@@ -3309,7 +3309,7 @@ NautilusListView .view, NautilusListView iconview {
     border: 1px solid;
     border-radius: 3px;
     color: #303030;
-    border-color: #35A854;
+    border-color: #FF5A00;
     background-color: #FFFFFF; }
   .nemo-window .nemo-inactive-pane .view, .nemo-window .nemo-inactive-pane iconview {
     background-color: #f2f2f2; }
@@ -3330,7 +3330,7 @@ NautilusListView .view, NautilusListView iconview {
       background-color: #f6f6f7;
       color: rgba(0, 0, 0, 0.87); }
       .nemo-window .sidebar .view.cell:selected, .nemo-window .sidebar iconview.cell:selected, .nemo-window .sidebar row.cell:selected {
-        background-color: #35A854;
+        background-color: #FF5A00;
         color: #FFFFFF; }
       .nemo-window .sidebar .view.expander, .nemo-window .sidebar iconview.expander, .nemo-window .sidebar row.expander {
         color: rgba(139, 139, 139, 0.935); }
@@ -3349,7 +3349,7 @@ NautilusListView .view, NautilusListView iconview {
    * properly
    */ }
   .caja-navigation-window .view .cell:selected, .caja-navigation-window iconview .cell:selected, .caja-navigation-window .view .cell:selected:focus {
-    background-image: linear-gradient(to bottom, #35A854, #35A854); }
+    background-image: linear-gradient(to bottom, #FF5A00, #FF5A00); }
   .caja-navigation-window .frame {
     border-width: 1px 0 1px 0; }
   .caja-navigation-window .caja-side-pane .view, .caja-navigation-window .caja-side-pane iconview,
@@ -3384,7 +3384,7 @@ NautilusListView .view, NautilusListView iconview {
     background-color: rgba(0, 0, 0, 0.05); }
     .open-document-selector-treeview.view:hover:selected, iconview.open-document-selector-treeview:hover:selected {
       color: #FFFFFF;
-      background-color: #35A854; }
+      background-color: #FF5A00; }
 
 .open-document-selector-name-label {
   color: rgba(0, 0, 0, 0.87); }
@@ -3404,12 +3404,12 @@ NautilusListView .view, NautilusListView iconview {
       background-color: rgba(0, 0, 0, 0.02); }
     .gedit-document-panel row:active {
       color: #FFFFFF;
-      background-color: #35A854; }
+      background-color: #FF5A00; }
       .gedit-document-panel row:active button {
         color: #FFFFFF; }
     .gedit-document-panel row:selected, .gedit-document-panel row:selected:hover {
       color: #FFFFFF;
-      background-color: #35A854; }
+      background-color: #FF5A00; }
     .gedit-document-panel row:hover:not(:selected) button:active {
       color: rgba(0, 0, 0, 0.87); }
   .gedit-document-panel row button {
@@ -3492,7 +3492,7 @@ workbench.csd > stack.titlebar:not(headerbar) {
     border-radius: 3px 3px 0 0; }
 
 editortweak .linked > entry.search:focus + .gb-linked-scroller {
-  border-top-color: #35A854; }
+  border-top-color: #FF5A00; }
 
 layouttab {
   background-color: #FFFFFF; }
@@ -3506,7 +3506,7 @@ eggsearchbar box.search-bar {
 
 pillbox {
   color: #FFFFFF;
-  background-color: #35A854;
+  background-color: #FF5A00;
   border-radius: 3px; }
   pillbox:disabled label {
     color: rgba(255, 255, 255, 0.5); }
@@ -3631,7 +3631,7 @@ button.documents-load-more {
   border-radius: 0; }
 
 .documents-icon-bg {
-  background-color: #35A854;
+  background-color: #FF5A00;
   color: #FFFFFF;
   border-radius: 2px; }
 
@@ -3644,7 +3644,7 @@ button.documents-load-more {
   color: #71d28b; }
 
 .documents-entry-tag, .photos-entry-tag {
-  background-color: #35A854;
+  background-color: #FF5A00;
   color: #FFFFFF;
   border-radius: 2px;
   border-width: 0;
@@ -3679,7 +3679,7 @@ TotemGrilo.vertical GdMainView.frame {
 
 SynapseGuiSelectionContainer *:selected,
 SynapseGuiViewVirgilio *:selected {
-  background-color: #35A854; }
+  background-color: #FF5A00; }
 
 .tr-workarea .undershoot,
 .tr-workarea .overshoot {
@@ -3724,7 +3724,7 @@ SynapseGuiViewVirgilio *:selected {
     .gnome-panel-menu-bar #tasklist-button:checked, .gnome-panel-menu-bar #tasklist-button:active,
     .mate-panel-menu-bar #tasklist-button:checked,
     .mate-panel-menu-bar #tasklist-button:active {
-      background-color: #35A854; }
+      background-color: #FF5A00; }
       .gnome-panel-menu-bar #tasklist-button:checked label, .gnome-panel-menu-bar #tasklist-button:active label,
       .mate-panel-menu-bar #tasklist-button:checked label,
       .mate-panel-menu-bar #tasklist-button:active label {
@@ -3749,14 +3749,14 @@ MatePanelAppletFrameDBus > MatePanelAppletFrameDBus {
 
 .mintmenu:selected {
   color: #FFFFFF;
-  background-color: #35A854; }
+  background-color: #FF5A00; }
 
 .wnck-pager {
   background-color: rgba(0, 0, 0, 0.04); }
   .wnck-pager:selected {
-    background-color: rgba(53, 168, 84, 0.6); }
+    background-color: rgba(255, 90, 0, 0.6); }
   .wnck-pager:hover {
-    background-color: rgba(53, 168, 84, 0.2); }
+    background-color: rgba(255, 90, 0, 0.2); }
 
 .xfce4-panel.panel {
   background-color: #2e2e33;
@@ -3781,14 +3781,14 @@ MatePanelAppletFrameDBus > MatePanelAppletFrameDBus {
   .mate-panel-menu-bar button:checked:not(#tasklist-button), .xfce4-panel.panel button:checked {
     color: #FFFFFF;
     border: none;
-    background-color: #35A854; }
+    background-color: #FF5A00; }
   .gnome-panel-menu-bar button:not(#tasklist-button) label,
   .mate-panel-menu-bar button:not(#tasklist-button) label, .xfce4-panel.panel button label, .gnome-panel-menu-bar button:not(#tasklist-button) image,
   .mate-panel-menu-bar button:not(#tasklist-button) image, .xfce4-panel.panel button image {
     color: inherit; }
 
 .floating-bar {
-  background-color: #35A854;
+  background-color: #FF5A00;
   color: #FFFFFF; }
   .floating-bar.top {
     border-radius: 0 0 2px 2px; }
@@ -3809,7 +3809,7 @@ BirdieWidgetsTweetList * {
 
 MarlinViewWindow *:selected, MarlinViewWindow *:selected:focus {
   color: #FFFFFF;
-  background-color: #35A854;
+  background-color: #FF5A00;
   outline-color: transparent; }
 
 MarlinViewWindow GtkIconView.view:selected, MarlinViewWindow GtkIconView.view:selected:focus, MarlinViewWindow GtkIconView.view:selected:hover, MarlinViewWindow GtkIconView.view:selected:focus:hover {
@@ -3829,13 +3829,13 @@ MarlinViewWindow FMListView, MarlinViewWindow FMColumnView {
     color: inherit; }
   .marlin-pathbar.pathbar:focus {
     color: rgba(0, 0, 0, 0.87);
-    border-color: #35A854;
+    border-color: #FF5A00;
     background-color: rgba(255, 255, 255, 0.9); }
   .marlin-pathbar.pathbar:disabled {
     color: rgba(0, 0, 0, 0.42);
     background-color: rgba(255, 255, 255, 0.75); }
   .marlin-pathbar.pathbar:active, .marlin-pathbar.pathbar:checked {
-    color: #35A854; }
+    color: #FF5A00; }
 
 .gala-notification {
   border: 1px solid rgba(0, 0, 0, 0.35);
@@ -3878,14 +3878,14 @@ SwitchboardCategoryView .view:selected:focus {
 
 EvWindow .content-view .view:selected, EvWindow .content-view iconview:selected,
 EvWindow .content-view .view:focus:selected {
-  background-color: #35A854;
+  background-color: #FF5A00;
   color: #FFFFFF; }
 
 .thunar .sidebar .view, .thunar .sidebar iconview {
   background-color: #f6f6f7;
   color: rgba(0, 0, 0, 0.87); }
   .thunar .sidebar .view:selected, .thunar .sidebar iconview:selected, .thunar .sidebar .view:active, .thunar .sidebar iconview:active {
-    background: #35A854;
+    background: #FF5A00;
     color: #FFFFFF; }
 
 .thunar toolbar.horizontal button image, .thunar .horizontal.inline-toolbar button image {
@@ -4044,7 +4044,7 @@ window.background.lightdm button.flat.option-button {
     background-color: rgba(0, 0, 0, 0.5); }
   window.background.lightdm button.flat.option-button:active {
     border-color: #c8c8ce;
-    background-color: #35A854;
+    background-color: #FF5A00;
     color: #FFFFFF; }
 
 window.background.lightdm button, window.background.lightdm button.toggle-button {
@@ -4056,7 +4056,7 @@ window.background.lightdm button, window.background.lightdm button.toggle-button
     background-color: rgba(0, 0, 0, 0.5); }
   window.background.lightdm button:active, window.background.lightdm button.selected, window.background.lightdm button.toggle-button:active, window.background.lightdm button.toggle-button.selected {
     border-color: rgba(200, 200, 206, 0.2);
-    background-color: #35A854;
+    background-color: #FF5A00;
     color: #FFFFFF; }
 
 window.background.lightdm entry {
@@ -4090,18 +4090,18 @@ window.background.lightdm .lightdm-combo {
   background-color: #3f3f43;
   color: #eeeeee; }
 
-@define-color accent_color #35A854;
+@define-color accent_color #FF5A00;
 @define-color theme_fg_color rgba(0, 0, 0, 0.87);
 @define-color theme_text_color #303030;
 @define-color theme_bg_color #f8f8f9;
 @define-color theme_base_color #FFFFFF;
-@define-color theme_selected_bg_color #35A854;
+@define-color theme_selected_bg_color #FF5A00;
 @define-color theme_selected_fg_color #FFFFFF;
 @define-color fg_color rgba(0, 0, 0, 0.87);
 @define-color text_color #303030;
 @define-color bg_color #f8f8f9;
 @define-color base_color #FFFFFF;
-@define-color selected_bg_color #35A854;
+@define-color selected_bg_color #FF5A00;
 @define-color selected_fg_color #FFFFFF;
 @define-color insensitive_bg_color #fcfcfd;
 @define-color insensitive_fg_color alpha(black, 0.5);
@@ -4110,7 +4110,7 @@ window.background.lightdm .lightdm-combo {
 @define-color theme_unfocused_text_color #303030;
 @define-color theme_unfocused_bg_color #f8f8f9;
 @define-color theme_unfocused_base_color #FFFFFF;
-@define-color theme_unfocused_selected_bg_color #35A854;
+@define-color theme_unfocused_selected_bg_color #FF5A00;
 @define-color theme_unfocused_selected_fg_color #FFFFFF;
 @define-color borders #c8c8ce;
 @define-color unfocused_borders #c8c8ce;
@@ -4127,7 +4127,7 @@ window.background.lightdm .lightdm-combo {
 @define-color wm_border #BDBDBD;
 @define-color wm_border_unfocused #cacaca;
 @define-color wm_shadow alpha(black, 0.35);
-@define-color wm_button_close_bg #35A854;
+@define-color wm_button_close_bg #FF5A00;
 @define-color wm_button_close_hover_bg #5acb78;
 @define-color wm_button_close_active_bg #1d5a2d;
 @define-color wm_icon_close_bg #F8F8F8;
@@ -4149,7 +4149,7 @@ popover.combo {
 row.expander {
   padding: 0px; }
   row.expander:checked image.expander-row-arrow:not(:disabled) {
-    color: #35A854; }
+    color: #FF5A00; }
   row.expander image.expander-row-arrow:disabled {
     color: rgba(0, 0, 0, 0.42); }
 
@@ -4175,7 +4175,7 @@ viewswitcher button {
     background: transparent;
     border-color: transparent; }
   viewswitcher button:checked, viewswitcher button:active {
-    border-color: #35A854; }
+    border-color: #FF5A00; }
   viewswitcher button > stack > box.narrow {
     font-size: 0.75rem;
     padding-top: 7px;
@@ -4191,7 +4191,7 @@ viewswitcher button {
     viewswitcher button > stack > box.wide label:dir(rtl) {
       padding-left: 7px; }
   viewswitcher button.needs-attention > stack > box label {
-    background-image: -gtk-gradient(radial, center center, 0, center center, 0.5, to(#35A854), to(transparent));
+    background-image: -gtk-gradient(radial, center center, 0, center center, 0.5, to(#FF5A00), to(transparent));
     background-size: 6px 6px;
     background-repeat: no-repeat;
     background-position: right 0px; }
