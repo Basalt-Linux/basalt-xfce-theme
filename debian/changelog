@@ -1,3 +1,9 @@
+basalt-xfce-theme (2.2) trixie; urgency=medium
+
+  * Final Basalt theme colours, light and dark.
+
+ -- Basalt Linux <basaltlinux@users.noreply.github.com>  Fri, 01 Jan 2027 12:45:00 +0500
+
 basalt-xfce-theme (2.1) trixie; urgency=medium
 
   * Use the Basalt accent colour throughout the theme.

@@ -1,12 +1,12 @@
 [Desktop Entry]
-Type=X-GNOME-Metatheme
 Name=Basalt-Dark
-Comment=Basalt Linux theme
+Type=X-GNOME-Metatheme
+Comment=Basalt Linux theme, based on Yaru
 Encoding=UTF-8
 
 [X-GNOME-Metatheme]
 GtkTheme=Basalt-Dark
 MetacityTheme=Basalt-Dark
 IconTheme=Basalt
-CursorTheme=Basalt-Cursor
-ButtonLayout=:minimize,maximize,close
+CursorTheme=Basalt-Cursor-Orange
+CursorSize=24

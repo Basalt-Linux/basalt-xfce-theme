@@ -9,4 +9,5 @@ Package: basalt-xfce-theme
 Architecture: all
 Depends: ${misc:Depends}
 Description: Basalt Xfce theme
- The Basalt Linux Xfce theme, light and dark. Light and dark, with Basalt orange accent.
+ The Basalt Linux Xfce theme, light and dark, with Basalt orange
+ accent. Based on Yaru by Canonical and the Yaru contributors.

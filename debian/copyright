@@ -1,11 +1,20 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: mint-themes
-Source: https://github.com/linuxmint/mint-themes
+Upstream-Name: Yaru
+Source: https://github.com/ubuntu/yaru
 
 Files: *
-Copyright: Linux Mint team and contributors
+Copyright: 2017-2026 Canonical Ltd and Yaru contributors
 License: GPL-3.0-or-later
 Comment:
- Based on the Mint-Y theme by the Linux Mint team, which is
- based on the Arc theme by horst3180. Renamed to Basalt and
- Basalt-Dark, accent colour changed to Basalt orange.
+ Upstream Yaru is GPL-3.0 with some artwork under CC-BY-SA-4.0.
+ Basalt Linux packaging: the theme is renamed to Basalt and its
+ accent colour is the Basalt orange #FF5A00. Light surfaces are proper white, dark is complete dark, and the suggested action colour is Basalt orange.
+
+License: GPL-3.0-or-later
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation, either version 3 of the License, or
+ (at your option) any later version.
+ .
+ On Debian systems, the complete text of the GNU General Public
+ License version 3 can be found in "/usr/share/common-licenses/GPL-3".

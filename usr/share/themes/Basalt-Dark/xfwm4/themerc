@@ -3,10 +3,10 @@
 # or
 # /usr/share/xfwm4/defaults
 
-active_text_color=#e3e3e3
-active_text_shadow_color=#e3e3e3
-inactive_text_color=#acacac
-inactive_text_shadow_color=#acacac
+active_text_color=#f7f7f7
+active_text_shadow_color=#f7f7f7
+inactive_text_color=#a7a7a7
+inactive_text_shadow_color=#a7a7a7
 title_shadow_active=false
 title_shadow_inactive=false
 full_width_title=true
@@ -21,4 +21,3 @@ shadow_delta_y=-10
 shadow_opacity=50
 show_app_icon=false
 show_popup_shadow=true
-
